@@ -3,6 +3,8 @@
 A study task manager that helps students plan daily academic tasks, track deadlines and see their progress.
 Built with **HTML, CSS, JavaScript, Chart.js and Local Storage** (no backend needed).
 
+**Live demo:** https://purnachandrika27.github.io/Studyflow/ (click "Load sample data" to see the dashboard)
+
 ## Features
 - Sidebar navigation: Dashboard, My Tasks, My Subjects, Calendar, Progress, Settings
 - Overview cards: total, pending, completed and high-priority pending tasks
@@ -37,7 +39,6 @@ studyflow/
 │   ├── storage.js   Local Storage load/save + sample data
 │   ├── ui.js        HTML for each page + Chart.js charts
 │   └── app.js       state, navigation and events
-├── assets/screenshots/
 └── README.md
 ```
 
@@ -50,8 +51,6 @@ studyflow/
 ## Deploy (GitHub Pages)
 Repo → Settings → Pages → Branch: `main` / root → Save.
 
-## Screenshots
-Add screenshots of the Dashboard and Progress pages to `assets/screenshots/` and link them here.
 
 ## Future improvements
 - AI study planner (LLM generates a daily schedule from subjects, priorities and deadlines)
